@@ -1,0 +1,32 @@
+# Secretos (NUNCA versionar la clave de Riot)
+.env
+*.env
+.env.*
+!.env.example
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.log
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+*.stackdump
+.DS_Store
+Thumbs.db
+
+# Datos locales de Docker
+pgdata/
+postgres-data/
